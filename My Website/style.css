@@ -1,5 +1,5 @@
 .first-page {
-    background-image: url(assets/Collage.jpg);
+    background-image: url(assets/anicollage.gif);
     margin: 0;
     padding: 0;
     background-size: cover;
@@ -105,4 +105,5 @@ background-attachment: fixed;
     text-decoration: none; 
     font-family:monospace;
 }
+
 
