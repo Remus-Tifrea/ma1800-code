@@ -4,7 +4,7 @@ Website:
 
 This is the link to my web-art project hosted on Github Pages:
 
-ggggggggggg.
+https://remus-tifrea.github.io/ma1800-code/101129084_MA1800_Web-Art-Project
 
 
 Project Description
